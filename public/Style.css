@@ -1,0 +1,186 @@
+/* Variables personalizadas sobre Bootstrap */
+:root {
+    --bs-primary: #4361ee;
+    --bs-primary-rgb: 67, 97, 238;
+    --bs-success: #4cc9f0;
+    --bs-info: #7209b7;
+}
+
+/* Personalización del tema */
+.bg-gradient-primary {
+    background: linear-gradient(135deg, var(--bs-primary) 0%, #3a0ca3 100%) !important;
+}
+
+/* Cards mejoradas */
+.card {
+    border: none;
+    border-radius: 15px;
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1) !important;
+}
+
+/* Badges personalizados */
+.badge {
+    border-radius: 10px;
+    font-weight: 500;
+}
+
+/* Botones mejorados */
+.btn {
+    border-radius: 10px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    border: none;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+}
+
+/* Navbar personalizado */
+.navbar {
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+/* Loading spinner personalizado */
+.spinner-border {
+    width: 3rem;
+    height: 3rem;
+}
+
+/* Libro cards mejoradas */
+.libro-card {
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+    border-radius: 12px;
+    padding: 1.5rem;
+    margin-bottom: 1rem;
+    border-left: 4px solid var(--bs-primary);
+    transition: all 0.3s ease;
+}
+
+.libro-card:hover {
+    transform: translateX(5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.libro-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 0.5rem;
+}
+
+.libro-titulo {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--bs-dark);
+    margin-bottom: 0.25rem;
+}
+
+.libro-id {
+    background: var(--bs-primary);
+    color: white;
+    padding: 0.25rem 0.75rem;
+    border-radius: 20px;
+    font-size: 0.875rem;
+    font-weight: 600;
+}
+
+.libro-anio {
+    color: #6c757d;
+    font-size: 1rem;
+}
+
+.libro-clasico {
+    border-left-color: #ffc107;
+}
+
+.libro-moderno {
+    border-left-color: #198754;
+}
+
+/* Estadísticas cards */
+.card.bg-primary,
+.card.bg-success,
+.card.bg-warning,
+.card.bg-info {
+    border-radius: 12px;
+}
+
+/* Mensajes de alerta personalizados */
+.alert {
+    border: none;
+    border-radius: 12px;
+    font-weight: 500;
+}
+
+/* Form controls mejorados */
+.form-control {
+    border-radius: 10px;
+    border: 2px solid #e9ecef;
+    padding: 0.75rem 1rem;
+    transition: all 0.3s ease;
+}
+
+.form-control:focus {
+    border-color: var(--bs-primary);
+    box-shadow: 0 0 0 0.25rem rgba(67, 97, 238, 0.25);
+}
+
+/* Footer */
+footer {
+    margin-top: auto;
+}
+
+/* Responsive improvements */
+@media (max-width: 768px) {
+    .display-4 {
+        font-size: 2rem;
+    }
+    
+    .card-body {
+        padding: 1rem;
+    }
+    
+    .libro-header {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+    
+    .libro-id {
+        align-self: flex-start;
+    }
+}
+
+/* Animaciones suaves */
+.fade-in {
+    animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Scroll personalizado */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--bs-primary);
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #3a0ca3;
+}
